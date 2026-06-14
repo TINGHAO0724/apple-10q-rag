@@ -1,0 +1,7 @@
+extracted/
+AAPL_10Q/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
